@@ -5,7 +5,7 @@ import pandas as pd
 import numpy as np
 import joblib
 import os
-
+#this is app.py
 # --- Load model and preprocessor ---
 model_path = os.path.join("model", "rf_model.pkl")
 preprocessor_path = os.path.join("model", "preprocessor.pkl")
